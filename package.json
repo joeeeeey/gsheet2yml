@@ -11,7 +11,7 @@
     "sheet"
   ],
   "author": "Joey",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "googleapis": "^43.0.0",
     "js-yaml": "^3.13.1"

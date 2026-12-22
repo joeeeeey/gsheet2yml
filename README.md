@@ -14,3 +14,7 @@ A repo to read and convert google sheet data to yaml file.
 ## Note: 
 
 When first run, you may to auth google sheet api at the auth url.
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
